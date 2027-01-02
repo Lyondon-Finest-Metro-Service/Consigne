@@ -5,6 +5,7 @@ tagline:
 category: { fr: Casiers de station, en: Station lockers }
 section: Stations
 status: released
+icon: icon.png
 kinds: [hardware, firmware]
 description:
   fr:
